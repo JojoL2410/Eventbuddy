@@ -1,0 +1,123 @@
+.event-details {
+  width: 100%;
+  max-width: 800px;
+  background: var(--white);
+  border: var(--border);
+  padding: 2rem;
+}
+
+.event-details__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.event-details__actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.event-details__title {
+  font-size: 2rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin: 0 0 1.5rem 0;
+}
+
+.event-details__section {
+  margin-bottom: 2rem;
+}
+
+.event-details__sub-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border-bottom: var(--border);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.event-details__sub-title--sm {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin: 1rem 0 0.5rem 0;
+}
+
+.event-details__grid {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 0.7rem 1rem;
+  align-items: start;
+}
+
+.event-details__label {
+  font-weight: 700;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  color: var(--grey-600);
+  text-transform: uppercase;
+}
+
+.event-details__value {
+  font-size: 0.9rem;
+}
+
+.event-details__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.event-details__participant-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem 0;
+}
+
+.participant-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--grey-200);
+}
+
+.participant-row__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.participant-row__name {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.participant-row__email {
+  font-size: 0.8rem;
+  color: var(--grey-600);
+}
+
+.event-details__assign {
+  margin-top: 1rem;
+}
+
+.event-details__add-participant {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-top: 0.5rem;
+
+  .form__select {
+    flex: 1;
+    padding: 0.5rem;
+  }
+}
+
+.btn-back-to-events {
+  margin-top: 1.5rem;
+}

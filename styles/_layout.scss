@@ -1,0 +1,158 @@
+body {
+  margin: 0;
+  font-family: var(--font);
+  background-color: var(--grey-100);
+  color: var(--black);
+  min-height: 100vh;
+}
+
+.site {
+  display: none;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 2rem;
+  gap: 2rem;
+  min-height: calc(100vh - 65px);
+}
+
+.site.active {
+  display: flex;
+}
+
+#site-event-form,
+#site-login,
+#site-participants,
+#site-tags {
+  flex-direction: column;
+  align-items: center;
+}
+
+#site-login {
+  justify-content: center;
+}
+
+#site-event-details {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.filter__box {
+  display: block;
+}
+
+.filter__toggle-btn {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .navbar {
+    padding: 0.8rem 1rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .navbar__menu {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .site {
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .filter {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+    border: 1px solid var(--grey-300);
+    border-radius: 8px;
+    background: white;
+    overflow: hidden;
+  }
+  .filter__toggle-btn {
+    width: 100%;
+    padding: 12px;
+    text-align: left;
+    background: var(--grey-100);
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .filter__box {
+     display: none;
+     padding: 1rem;
+     border-top: 1px solid var(--grey-200);
+   }
+  .filter.open .filter__box {
+    display: block !important;
+  }
+
+  .event-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+  }
+
+  .event-details__grid {
+    grid-template-columns: 1fr;
+  }
+
+  #site-event-details {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar__item {
+    font-size: 0.75rem;
+    padding: 0.4rem 0.6rem;
+  }
+
+  .event-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .participant-item {
+    flex-wrap: wrap;
+  }
+
+  .tag-display__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tag-display__input {
+    width: 100%;
+  }
+
+  .form__actions {
+    flex-direction: column;
+  }
+
+  .event-details__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .event-details__title {
+    font-size: 1.4rem;
+  }
+
+  .participant-display__header,
+  .event-display__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .event-details__add-participant {
+    flex-direction: column;
+  }
+}

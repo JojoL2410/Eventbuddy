@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="de" data-theme="light">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>EventBuddy - Event_view Management</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+<nav class="navbar">
+    <h1 class="navbar__logo">EventBuddy</h1>
+    <div class="navbar__menu">
+        <button class="navbar__item" id="btn-events">Events</button>
+        <button class="navbar__item" id="btn-participants">Teilnehmer</button>
+        <button class="navbar__item" id="btn-tags">Tags</button>
+    </div>
+    <button class="navbar__profile-btn" id="btn-profile">Profil</button>
+</nav>
+
+<section class="site" id="site-events">
+    <aside class="filter">
+        <section class="filter__box" id="box-status">
+            <h3 class="filter__box-title">STATUS</h3>
+            <ul class="filter__box-list">
+                <li class="filter__box-item">
+                    <input type="checkbox" id="status-geplant" class="filter__checkbox">
+                    <label for="status-geplant" class="filter__label">Geplant</label>
+                </li>
+                <li class="filter__box-item">
+                    <input type="checkbox" id="status-abgeschlossen" class="filter__checkbox">
+                    <label for="status-abgeschlossen" class="filter__label">Abgeschlossen</label>
+                </li>
+            </ul>
+        </section>
+        <section class="filter__box" id="box-persons">
+            <h3 class="filter__box-title">TEILNEHMER</h3>
+            <ul class="filter__box-list"></ul>
+        </section>
+        <section class="filter__box" id="box-tags">
+            <h3 class="filter__box-title">TAGS</h3>
+            <ul class="filter__box-list"></ul>
+        </section>
+    </aside>
+    <main class="event-display">
+        <header class="event-display__header">
+            <h2 class="event-display__title">EVENTS</h2>
+            <button class="btn btn--primary" id="btn-add-event">+ EVENT</button>
+        </header>
+        <ul class="event-grid"></ul>
+    </main>
+</section>
+
+<section class="site" id="site-participants">
+    <main class="participant-display">
+        <header class="participant-display__header">
+            <h2 class="participant-display__title">TEILNEHMER</h2>
+            <button class="btn btn--primary" id="btn-add-participant">+ TEILNEHMER</button>
+        </header>
+        <ul class="participant-list"></ul>
+    </main>
+</section>
+
+<section class="site" id="site-tags">
+    <main class="tag-display">
+        <header class="tag-display__header">
+            <h2 class="tag-display__title">TAGS</h2>
+            <div class="tag-display__controls">
+                <input type="text" class="tag-display__input" placeholder="Neuer Tag...">
+                <button class="btn btn--primary" id="btn-add-tag">HINZUFÜGEN</button>
+            </div>
+        </header>
+        <ul class="tag-list"></ul>
+    </main>
+</section>
+
+<section class="site" id="site-event-form">
+</section>
+
+<section class="site" id="site-event-details">
+</section>
+
+<section class="site" id="site-login">
+    <main class="auth">
+        <header class="auth__header">
+            <h2 class="auth__title">LOGIN</h2>
+        </header>
+        <form onsubmit="return false;">
+            <div class="auth__group">
+                <input type="email" class="auth__input" placeholder="E-Mail" required>
+            </div>
+            <div class="auth__group">
+                <input type="password" class="auth__input" placeholder="Passwort" required>
+            </div>
+            <div class="auth__actions">
+                <button type="submit" class="btn btn--primary">ANMELDEN</button>
+            </div>
+        </form>
+    </main>
+</section>
+
+<script src="JS/helpers.js"></script>
+<script src="JS/model.js"></script>
+<script src="JS/navigation.js"></script>
+<script src="JS/eventView.js"></script>
+<script src="JS/eventDetailView.js"></script>
+<script src="JS/eventFormView.js"></script>
+<script src="JS/participantView.js"></script>
+<script src="JS/tagView.js"></script>
+<script src="JS/controller.js"></script>
+
+</body>
+</html>

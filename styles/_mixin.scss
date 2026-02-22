@@ -1,0 +1,11 @@
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin card-style {
+  border: 1px solid $color-border;
+  padding: 1.5rem;
+  background: white;
+}

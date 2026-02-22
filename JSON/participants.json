@@ -1,0 +1,14 @@
+{
+  "participants": [
+    {
+      "id": 1,
+      "name": "Anna Schmidt",
+      "email": "anna@example.com"
+    },
+    {
+      "id": 2,
+      "name": "Max Mustermann",
+      "email": "max@example.com"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+$color-primary:    #6b21a8;
+$color-secondary:  #16a34a;
+$color-bg:         #f0faf0;
+$color-border:     #3b0764;
+$color-text:       #3b0764;
+$color-text-light: #166534;
+$color-gray-light: #bbf7d0;
+$font-main: 'Inter', Arial, sans-serif;
+
+:root {
+  --font:               #{$font-main};
+  --white:              #ffffff;
+  --black:              #{$color-text};
+  --border:             1px solid #{$color-border};
+  --primary-btn-bg:     #{$color-primary};
+  --primary-btn-hover:  #581c87;
+  --grey-100:           #{$color-bg};
+  --grey-200:           #{$color-gray-light};
+  --grey-600:           #{$color-text-light};
+}

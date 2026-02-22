@@ -1,0 +1,33 @@
+{"events": [
+  {
+    "id": 1,
+    "title": "Web Workshop",
+    "date": "2026-03-15",
+    "time": "14:00",
+    "location": "Raum 101",
+    "status": "GEPLANT",
+    "description": "Lerne modernes Webdesign.",
+    "tags": [
+      "BUSINESS",
+      "WORKSHOP"
+    ],
+    "participantIds": [
+      1
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Jazz Night",
+    "date": "2026-03-20",
+    "time": "20:00",
+    "location": "Kulturbar",
+    "status": "GEPLANT",
+    "description": "Ein entspannter Abend mit Live-Musik.",
+    "tags": [
+      "KULTUR"
+    ],
+    "participantIds": [
+      2
+    ]
+  }
+]}
